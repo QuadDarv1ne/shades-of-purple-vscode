@@ -32,12 +32,8 @@
 <p align="center">
   <strong>NEW:</strong> Diff Colors · Co-pilot Chat · Shades of Purple (Super Dark) <code>BETA</code>
 </p>
-
 <br />
 <br />
-
-
-
 <br />
 
 ## About
@@ -113,9 +109,6 @@ Watch this comprehensive video guide to see Shades of Purple in action. Learn th
 
 <br />
 <br />
-
-
-
 <br />
 
 <div >
@@ -141,9 +134,6 @@ Get started with Shades of Purple in under a minute:
 
 <br />
 <br />
-
-
-
 <br />
 
 <div >
@@ -164,9 +154,6 @@ Prefer the command palette? Here's the quick way:
 
 <br />
 <br />
-
-
-
 <br />
 
 <div >
